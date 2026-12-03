@@ -22,6 +22,6 @@
 
 ## Links
 - [Home](https://sheledzahav.com/)
-- [Projects](https://sheledzahav.com/#work)
+- [Projects](https://sheledzahav.com/#projects)
 - [FAQ](https://sheledzahav.com/#faq)
 - [Contact](https://sheledzahav.com/#contact)
